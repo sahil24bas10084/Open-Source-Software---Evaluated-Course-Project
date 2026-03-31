@@ -1,0 +1,21 @@
+====================================================
+          PROJECT MANIFEST FILE
+====================================================
+
+Project Name  : Open Linux project
+Author        : Sahil Rasam
+Version       : 1
+Date Created  : 2026-03-31
+License       : 1
+
+Description:
+  I have created this open linux project as a submission for benefit of the open source community and My open linux project
+
+Git Commands Used:
+  git init     - Initialize repository
+  git add .    - Stage all files
+  git commit   - Save changes
+  git push     - Upload to remote
+
+Generated on  : Tue Mar 31 15:33:19 UTC 2026
+====================================================
