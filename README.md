@@ -91,3 +91,4 @@ The software studied (Git) is licensed under **GNU GPL v2**.
 - Official Git Website: https://git-scm.com
 - Pro Git Book: https://git-scm.com/book
 - GNU GPL v2: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+# Open-Source-Software---Evaluated-Course-Project
